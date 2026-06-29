@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Elite Fitness SaaS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+
+  <h1>ELITE FITNESS</h1>
+
+  <p>Train like an athlete. Build like a champion. Transform your body with elite coaching programs.</p>
+
+  <button class="btn" onclick="document.getElementById('stats').scrollIntoView({behavior:'smooth'})">
+    Start Transformation
+  </button>
+
+</div>
+
+<!-- STATS -->
+<div class="section hidden" id="stats">
+  <h2>Results That Speak</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h1 id="t1">0</h1>
+      <p>Transformations</p>
+    </div>
+
+    <div class="card">
+      <h1 id="t2">0</h1>
+      <p>Expert Trainers</p>
+    </div>
+
+    <div class="card">
+      <h1 id="t3">0</h1>
+      <p>Success Rate %</p>
+    </div>
+  </div>
+</div>
+
+<!-- TRAINERS PREVIEW -->
+<div class="section hidden">
+  <h2>Featured Trainers</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Rahul</h3>
+      <p>Muscle Gain Expert</p>
+    </div>
+
+    <div class="card">
+      <h3>Aman</h3>
+      <p>Fat Loss Coach</p>
+    </div>
+
+    <div class="card">
+      <h3>Sara</h3>
+      <p>Strength Trainer</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="section hidden">
+  <h2>How It Works</h2>
+
+  <div class="grid">
+
+    <div class="card">1. Choose Trainer</div>
+    <div class="card">2. Pick Program</div>
+    <div class="card">3. Start Training</div>
+
+  </div>
+</div>
+
+<!-- FINAL CTA -->
+<div class="section hidden" style="text-align:center;">
+  <h2>Start Your Transformation Today</h2>
+  <button class="btn">Book Now</button>
+</div>
+
+<script src="animations.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
